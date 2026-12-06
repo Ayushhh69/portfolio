@@ -62,7 +62,7 @@
       <details class="detail">
         <summary>How the drawing agents work</summary>
         <ul class="plain">
-          <li><strong>Tool calling.</strong> Integrated Claude through the Anthropic-compatible Meridian proxy and built tools for view classification, crop dispatch, arithmetic, evidence recording, and engineering checks.</li>
+          <li><strong>LLM integration and tool calling.</strong> Connected the drawing-analysis pipeline to a large language model (LLM) through an API. Built tools to classify drawing views, route cropped images, run calculations, record source evidence, and validate results.</li>
           <li><strong>Review and fallback.</strong> Connected agent results to a Python ingestion and estimation pipeline. The system grades confidence and evidence, flags values for human review, keeps an audit trail, and falls back to deterministic readers if the agent can’t finish.</li>
           <li><strong>Reliability and cost.</strong> Added parallel crop dispatch, context resets with persistent task state, prompt caching, rate-limit retries, deadlines and cancellation, token metering, and regression tests.</li>
           <li><strong>Dataset annotation.</strong> Designed a separate workflow for roughly 8,000 engineering images that combines zero-shot draft labels, human correction, and active learning.</li>
