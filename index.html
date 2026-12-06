@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#06111C">
 <title>Ayush Singh · Software and ML engineer</title>
-<meta name="description" content="Ayush Singh builds AI agents for engineering drawings, document automation workflows, and reliable Python and TypeScript services. Machine Learning Intern at CivilBolt.">
+<meta name="description" content="Ayush Singh is a Machine Learning Intern at CivilBolt, building AI agents for engineering drawings and workflows for tender classification and verification.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Hanken+Grotesk:wght@400;500&display=swap">
@@ -29,9 +29,9 @@
   <div class="container journey">
     <section id="home" class="hero">
       <h1 aria-label="Ayush Singh"><span>Ayush</span> <span>Singh</span></h1>
-      <p class="hero-copy">I build AI agents for engineering drawings and reliable document software.</p>
+      <p class="hero-copy">I’m a Machine Learning Intern at CivilBolt, building AI agents that read engineering drawings.</p>
       <div class="hero-actions">
-        <a class="button" href="mailto:ayush180705@gmail.com">Email me</a>
+        <a class="button" href="#work">CivilBolt case study</a>
         <a class="text-link" href="#projects">View projects</a>
       </div>
     </section>
@@ -48,11 +48,11 @@
       </figcaption>
     </figure>
     <section id="work" class="experience">
-      <h2>Teaching models to read engineering drawings</h2>
-      <p class="role">Machine Learning Intern at CivilBolt, <time datetime="2026-06">June 2026</time> to present</p>
-      <p>I built a two-tier LLM and vision-language agent system for General Arrangement Drawings (GADs). A structure-level agent sends cropped views to specialist agents, which label dimensions and derive engineering quantities from PDFs.</p>
-      <div class="benchmark">
-        <h3>Agent benchmark</h3>
+      <h2>Machine learning at CivilBolt</h2>
+      <p class="role">Machine Learning Intern, <time datetime="2026-06">June 2026</time> to present</p>
+      <p>I built a system that reads engineering drawings and extracts dimensions and quantities for estimation. For General Arrangement Drawings (GADs), a structure-level agent routes cropped views to specialist vision-language agents. The pipeline links extracted values to source evidence and flags uncertain results for review.</p>
+      <div class="benchmark benchmark-primary">
+        <h3>Drawing agent benchmark</h3>
         <div class="stats">
           <div><b>43%</b><span>lower mean wall-clock time</span></div>
           <div><b>14%</b><span>fewer input tokens</span></div>
@@ -68,12 +68,19 @@
           <li><strong>Dataset annotation.</strong> Designed a separate workflow for roughly 8,000 engineering images that combines zero-shot draft labels, human correction, and active learning.</li>
         </ul>
       </details>
+      <div class="benchmark">
+        <h3>Tender classification and verification</h3>
+        <div class="stats">
+          <div><b>90.7%</b><span>classifier accuracy on 237 tender pages</span></div>
+          <div><b>309</b><span>automated tests for the bid-submission checker</span></div>
+        </div>
+      </div>
       <details class="detail">
-        <summary><h3>Tender classification and verification</h3></summary>
+        <summary>How the tender workflows were built</summary>
         <ul class="plain">
-          <li>Built routing and extraction workflows for TCS, GAD, and L-section drawings using YOLO, PaddleOCR, and NuExtract3. The page classifier reached <strong>90.7% accuracy</strong> on 237 tender pages.</li>
+          <li>Built routing and extraction workflows for TCS, GAD, and L-section drawings using YOLO, PaddleOCR, and NuExtract3.</li>
           <li>Fine-tuned an extraction model on 68 examples, increasing micro-F1 from <strong>36.4% to 43.1%</strong> while maintaining valid JSON on every evaluated output. Used 4-bit loading and moved OCR to the CPU to fit inference on a 6 GB GPU.</li>
-          <li>Built a bid-submission checker with rule validation, source evidence, and 309 automated tests. Worked with a 712-page tender kit spanning 25 documents.</li>
+          <li>Built a bid-submission checker with rule validation and source evidence. Worked with a 712-page tender kit spanning 25 documents.</li>
         </ul>
       </details>
     </section>
